@@ -1,1 +1,1 @@
-Welcome to the practica_3 wiki!
+practica 3, permet guardar la partida començada en BAS per poder tornar a ella en qualsevol moment.
